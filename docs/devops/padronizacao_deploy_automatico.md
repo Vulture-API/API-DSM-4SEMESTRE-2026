@@ -1,5 +1,9 @@
 # PADRONIZAÇÃO DE DEVOPS: DEPLOY AUTOMÁTICO (CONTINUOUS DEPLOYMENT)
 
+> [!NOTE]
+> **Atualização da Arquitetura (AWS EC2 + Docker Compose):**
+> A stack atual do projeto Vulture foi consolidada no repositório integrado `API-DSM-4-INFRA` (monólito modular backend + frontend Next.js + Nginx + Mosquitto + Redis + serviços Python de recepção e persistência), e a automação de deploy na AWS fica isolada no repositório dedicado **`API-DSM-4-DEPLOY`**. Para a implementação de deploy automático na **AWS (EC2 + Docker Compose + GitHub OIDC/SSM)**, consulte o guia atualizado em [`docs/devops/deploy_automatico_aws.md`](./deploy_automatico_aws.md) e o workflow [`.github/workflows/deploy-aws.yml`](../../.github/workflows/deploy-aws.yml). O restante deste documento preserva a referência histórica da configuração inicial em Render/Vercel.
+
 **Projeto:** Sistema de Estações Meteorológicas IoT — Cenário 01 (Agritech)  
 **Instituição / Parceiro:** Fatec São José dos Campos / Tecsus — Tecnologias para a Sustentabilidade  
 **Curso / Semestre:** 4º DSM — Semestre 2026-2  
@@ -27,7 +31,8 @@ O fluxo de entrega contínua depende da estrita observância da divisão de resp
 | :--- | :--- | :--- | :--- |
 | **Testes** | Colega de Testes | Suíte de testes unitários e de integração (`pytest` para Backend e `vitest` para Frontend). Endpoint `/health` validado. | Falha de execução nos testes locais ou ausência de cobertura mínima acordada. |
 | **Integração Contínua (CI)** | Colega de CI | Workflow `.github/workflows/ci.yml` configurado para executar checagem de lint (`ruff`), checagem estática de tipos (`tsc`), testes automatizados e compilação de build a cada Pull Request. | PR reprovado automaticamente se houver qualquer erro de lint, tipagem ou teste quebrado. |
-| **Deploy Contínuo (CD)** | Responsável por Deploy | Workflow `.github/workflows/deploy.yml`, configuração de provedores em nuvem, gestão de segredos, smoke test pós-deploy e rotinas de contingência/rollback. | O deploy é impedido de executar se os jobs de CI não obtiverem status de aprovação completa na branch `main`. |
+| **Deploy Contínuo (CD)** | Responsável por Deploy | Workflow `.github/workflows/deploy.yml` / `.github/workflows/deploy-aws.yml`, configuração de provedores em nuvem, gestão de segredos, smoke test pós-deploy e rotinas de contingência/rollback. | O deploy é impedido de executar se os jobs de CI não obtiverem status de aprovação completa na branch `main`. |
+| **Release (Governança)** | `@EnricoGermano` | Aprovação do gate de `production`, validação do checklist Go/No-Go, versionamento (tags SemVer + GitHub Releases) e coordenação de rollback. Detalhes em [`docs/devops/processo_release.md`](./processo_release.md). | Publicação em produção bloqueada sem aprovação no Environment `production` ou com checklist Go/No-Go pendente. |
 
 ### 2.1. Contrato Técnico de Integração
 
