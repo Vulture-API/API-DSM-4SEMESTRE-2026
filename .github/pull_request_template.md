@@ -37,6 +37,12 @@ Descreva os testes executados ou informe N/A.
 
 Informe se a alteração afeta banco de dados, API, front-end, configuração, monitoramento, CI/CD ou outra parte do sistema.
 
+### Atenção para Release / Deploy
+- [ ] Requer nova variável de ambiente ou secret em produção
+- [ ] Requer alteração/migration de banco de dados
+- [ ] Altera infraestrutura, Docker, Nginx ou workflow de CI/CD
+- [ ] Sem impacto especial de deploy
+
 ## Evidências
 
 Adicione prints, logs, exemplos de requisição/resposta ou outras evidências quando necessário.

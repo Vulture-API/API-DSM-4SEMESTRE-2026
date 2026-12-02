@@ -1,0 +1,17 @@
+# Code Owners - Governanca de Release e Infraestrutura
+# Alteracoes nos caminhos abaixo exigem revisao do Responsavel pelo Release.
+
+# Pipelines e configuracoes do GitHub
+/.github/workflows/ @EnricoGermano
+/.github/CODEOWNERS @EnricoGermano
+/.github/release.yml @EnricoGermano
+
+# Infraestrutura, containers e scripts de deploy
+/docker-compose.yml @EnricoGermano
+/render.yaml @EnricoGermano
+/scripts/ @EnricoGermano
+/API-DSM-4-DEPLOY/ @EnricoGermano
+/API-DSM-4-INFRA/ @EnricoGermano
+
+# Documentacao de DevOps e Release
+/docs/devops/ @EnricoGermano
