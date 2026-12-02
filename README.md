@@ -6,7 +6,7 @@
   Solução IoT para monitoramento meteorológico desenvolvida pela Equipe Vulture.
   </p>
 
-  > **Status do Projeto:** Sprint 3 iniciada
+  > **Status do Projeto:** Sprint 4 — Consolidação DevOps
 > 
   > **Jira:** https://vultureapi.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog
 > 
@@ -35,22 +35,36 @@
 
 O Product Backlog é mantido e refinado continuamente no Jira e no Confluence.
 
+## Product Backlog
+
+Esta tabela apresenta as User Stories do produto, com suas prioridades e estimativas de planejamento. Os links nos identificadores direcionam para os respectivos registros no Jira.
+
 | ID | Prioridade | User Story | Planning Poker |
-|---:|:---:|---|---:|
-| 1 | Alta | Como Administrador, quero cadastrar e gerenciar estações meteorológicas, para controlar as estações instaladas. | 8 |
-| 2 | Alta | Como Administrador, quero cadastrar sensores e parâmetros, para permitir diferentes tipos de medições. | 8 |
-| 3 | Alta | Como Administrador, quero cadastrar e gerenciar usuários, para incluí-los no Sistema. | 8 |
-| 4 | Alta | Como Gerente Agrícola, quero visualizar o status das estações, para identificar problemas de comunicação. | 5 |
-| 5 | Alta | Como Gerente Agrícola, quero cadastrar e configurar alertas meteorológicos, para ser avisado sobre condições críticas. | 5 |
-| 6 | Alta | Como Cliente, quero contar com a disponibilidade e escalabilidade do sistema, para suportar o crescimento das estações e atender ao SLA definido. | 13 |
-| 7 | Alta | Como Gerente Agrícola, quero visualizar os dados meteorológicos atuais, para acompanhar as condições climáticas. | 8 |
-| 8 | Alta | Como Gerente Agrícola, quero visualizar o histórico dos dados, para analisar períodos anteriores. | 8 |
-| 9 | Média | Como Administrador, quero identificar estações ou sensores com falhas ou dados inconsistentes, para facilitar a manutenção. | 13 |
-| 10 | Média | Como Administrador, quero gerenciar o acesso de usuários cadastrados no Sistema, para controlar os níveis de acesso. | 8 |
-| 11 | Média | Como Gerente Agrícola, quero visualizar estatísticas dos dados, para analisar o comportamento do clima e visualizar previsões futuras. | 13 |
-| 12 | Média | Como Gerente Agrícola, quero receber os dados tratados das estações, para centralizar as informações. | 8 |
-| 13 | Alta | Como Gerente Agrícola, quero cadastrar e gerenciar propriedades agrícolas, para associá-las às estações meteorológicas e organizar o monitoramento climático de cada propriedade. | 8 |
-| 16 | Baixa | Como Cliente, quero que o sistema possua um pipeline de CI, para automação de testes e validações de código. | 13 |
+|:---|:---:|---|---:|
+| [US01](https://vultureapi.atlassian.net/browse/SCRUM-350) | Alta | Como Administrador, quero cadastrar e gerenciar estações meteorológicas, para controlar as estações instaladas. | 8 |
+| [US02](https://vultureapi.atlassian.net/browse/SCRUM-351) | Alta | Como Administrador, quero cadastrar sensores e parâmetros, para permitir diferentes tipos de medições. | 8 |
+| [US03](https://vultureapi.atlassian.net/browse/SCRUM-352) | Alta | Como Administrador, quero cadastrar e gerenciar usuários, para incluí-los no Sistema. | 8 |
+| [US04](https://vultureapi.atlassian.net/browse/SCRUM-353) | Alta | Como Gerente Agrícola, quero visualizar o status das estações, para identificar problemas de comunicação. | 5 |
+| [US05](https://vultureapi.atlassian.net/browse/SCRUM-354) | Alta | Como Gerente Agrícola, quero cadastrar e configurar alertas meteorológicos, para ser avisado sobre condições críticas. | 5 |
+| [US06](https://vultureapi.atlassian.net/browse/SCRUM-355) | Alta | Como Cliente, quero contar com a disponibilidade e escalabilidade do sistema, para suportar o crescimento das estações e atender ao SLA definido. | 13 |
+| [US07](https://vultureapi.atlassian.net/browse/SCRUM-393) | Alta | Como Gerente Agrícola, quero visualizar os dados meteorológicos atuais, para acompanhar as condições climáticas. | 8 |
+| [US08](https://vultureapi.atlassian.net/browse/SCRUM-394) | Alta | Como Gerente Agrícola, quero visualizar o histórico dos dados, para analisar períodos anteriores. | 8 |
+| [US09](https://vultureapi.atlassian.net/browse/SCRUM-395) | Média | Como Administrador, quero identificar estações ou sensores com falhas ou dados inconsistentes, para facilitar a manutenção. | 13 |
+| [US10](https://vultureapi.atlassian.net/browse/SCRUM-396) | Média | Como Administrador, quero gerenciar o acesso de usuários cadastrados no Sistema, para controlar os níveis de acesso. | 8 |
+| [US11](https://vultureapi.atlassian.net/browse/SCRUM-397) | Média | Como Gerente Agrícola, quero visualizar estatísticas dos dados, para analisar o comportamento do clima e visualizar previsões futuras. | 13 |
+| [US12](https://vultureapi.atlassian.net/browse/SCRUM-398) | Média | Como Gerente Agrícola, quero receber os dados tratados das estações, para centralizar as informações. | 8 |
+| [US13](https://vultureapi.atlassian.net/browse/SCRUM-399) | Alta | Como Gerente Agrícola, quero cadastrar e gerenciar propriedades agrícolas, para associá-las às estações meteorológicas e organizar o monitoramento climático de cada propriedade. | 8 |
+| [US15](https://vultureapi.atlassian.net/browse/SCRUM-554) | Baixa | Como Gerente Agrícola, quero gerar três tipos de relatórios meteorológicos, para consultar os dados coletados. | 5 |
+| [US16](https://vultureapi.atlassian.net/browse/SCRUM-555) | Baixa | Como Cliente, quero visualizar os dados meteorológicos disponibilizados, para acompanhar as condições climáticas. | 8 |
+| [US17](https://vultureapi.atlassian.net/browse/SCRUM-556) | Baixa | Como Cliente, quero que o sistema possua um pipeline de CI, para automação de testes e validações de código. | 13 |
+| [US18](https://vultureapi.atlassian.net/browse/SCRUM-557) | Baixa | Como Administrador, quero configurar o datalogger e a coleta dos dados, para permitir o funcionamento da estação meteorológica. | 13 |
+
+### Notas de rastreabilidade
+
+- A numeração segue os registros atuais das User Stories no Jira. A US14 não possui registro localizado; documentos anteriores identificam a história de relatórios como US14, atualmente cadastrada como US15 — SCRUM-554.
+- O pipeline de CI possui um registro anterior na SCRUM-400, identificado como US16. Para as Sprints 3 e 4, a referência é US17 — SCRUM-556. A US16 — SCRUM-555 corresponde à visualização de dados meteorológicos.
+- As prioridades da tabela representam o planejamento documentado. Na US17, a descrição registra prioridade Baixa, enquanto o campo de prioridade atual do Jira está como Highest; essa divergência permanece pendente de alinhamento.
+- A evolução para um quarto relatório meteorológico está registrada na SCRUM-646, vinculada à US15, preservando nesta tabela a redação original da história.
 
   # 🏗️ Arquitetura do Projeto
 
@@ -82,6 +96,29 @@ Principais componentes da solução:
   | Sprint 1 | 07/09/2026 a 27/09/2026 | [Documentação](docs/Sprint1) | A adicionar |
   | Sprint 2 | 05/10/2026 a 25/10/2026 | [Documentação](docs/Sprint2) | A adicionar |
   | Sprint 3 | 02/11/2026 a 23/11/2026 | [Documentação](docs/Sprint3) | A adicionar |
+  | Sprint 4 | 30/11/2026 a 07/12/2026 | [Documentação](docs/Sprint4) | A adicionar |
+
+  ## Sprint 4 — Consolidação DevOps
+
+A Sprint 4 contempla a consolidação das evidências e as apresentações
+de DevOps dos sete integrantes, incluindo processo e rastreabilidade,
+documentação, CI, testes unitários e de integração, QA, monitoramento
+e deploy.
+
+Também contempla a preparação e validação de uma nova release
+e a evolução do módulo de relatórios.
+
+### Documentos da Sprint
+
+- [Backlog](docs/Sprint4/backlog-sprint-4.md)
+- [Tasks](docs/Sprint4/tasks-sprint-4.md)
+- [Critérios de aceitação](docs/Sprint4/criterios-aceitacao.md)
+- [Cenários de validação](docs/Sprint4/cenarios-sprint-4.md)
+- [Ata de alinhamento e rodízio das releases](https://vultureapi.atlassian.net/wiki/spaces/V/pages/70713345)
+
+A equipe acordou o rodízio da responsabilidade pelas releases a cada
+sprint, com definição durante a Planning e registro na ata e no Jira.
+Na Sprint 4, Enrico Germano conduz a release com apoio da equipe.
 
   ---
 
@@ -151,6 +188,17 @@ Principais componentes da solução:
 
   <a href="https://www.docker.com/">
     <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  </a>
+    <a href="https://www.espressif.com/en/products/socs/esp32">
+    <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/>
+  </a>
+
+  <a href="https://aws.amazon.com/">
+    <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS"/>
+  </a>
+
+  <a href="https://platformio.org/">
+    <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white" alt="PlatformIO"/>
   </a>
 
 </h4>
@@ -343,25 +391,25 @@ Principais componentes da solução:
 
   # 📌 Status do Projeto
 
-**Fase atual:** Sprint 2 concluída — Sprint 3 iniciada.
+**Fase atual:** Sprint 3 finalizada — Sprint 4 em andamento, com foco na consolidação DevOps.
 
-A equipe concluiu a Sprint 2 e está preparando a Sprint 3, consolidando a documentação, revisando o processo de trabalho e organizando os próximos incrementos da solução.
+A Sprint 4 contempla a consolidação das evidências e as apresentações das atividades DevOps dos sete integrantes da equipe, abrangendo:
 
-Nesta Sprint estão sendo desenvolvidas e aprimoradas funcionalidades relacionadas a:
-
-- visualização dos dados meteorológicos atuais;
-- consulta do histórico;
-- identificação de falhas e inconsistências;
-- gerenciamento de acesso de usuários;
-- estatísticas e previsões meteorológicas;
-- recebimento, validação e armazenamento dos dados das estações;
-- gerenciamento de propriedades agrícolas;
-- monitoramento de disponibilidade e desempenho;
+- processo de trabalho e rastreabilidade;
+- documentação do processo DevOps;
 - pipeline de Integração Contínua;
-- evolução e documentação da arquitetura da solução.
+- testes unitários e de integração;
+- garantia de qualidade (QA);
+- monitoramento da aplicação;
+- deploy, validação pós-deploy e preparação de uma nova release;
+- evolução do módulo de relatórios meteorológicos.
 
-A arquitetura atual utiliza um backend estruturado como **monólito modular**, mantendo serviços específicos para ingestão e processamento dos dados meteorológicos.
+As atividades já apresentadas na Sprint 3 também serão referenciadas na documentação da Sprint 4, preservando suas evidências e a participação de todos.
 
-A equipe também está aprimorando a rastreabilidade entre requisitos, User Stories, Tasks, branches, commits, Pull Requests, testes e entregas.
+A equipe acordou o rodízio da responsabilidade pelas releases a cada sprint, com definição durante a Planning e registro na documentação. Na Sprint 4, Enrico Germano conduz a release com apoio da equipe.
 
-Alterações relevantes de escopo, arquitetura ou processo são registradas no Jira, Confluence e na documentação versionada.
+A arquitetura atual utiliza um backend estruturado como **monólito modular**, mantendo serviços específicos para ingestão e processamento dos dados meteorológicos e integração com a estação física baseada em ESP32.
+
+A rastreabilidade relaciona requisitos, User Stories, Tasks, branches, commits, Pull Requests, testes e entregas.
+
+📂 [Documentação da Sprint 4](docs/Sprint4)
