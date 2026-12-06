@@ -378,5 +378,5 @@ Controla os cargos do sistema e exatamente o que cada perfil pode visualizar ou 
 * [Requisitos Funcionais](requisitos/requisitos-funcionais.md)
 * [Requisitos Não Funcionais](requisitos/requisitos-nao-funcionais.md)
 * [Regras de Gerenciamento de Estações Meteorológicas](regras-estacoes-meteorologicas.md)
-* [Validação de Usabilidade das Interfaces (RNF07)](qa/usabilidade-scrum-523-rnf07.md)
-* [Guia de Deploy Automático na AWS](devops/deploy_automatico_aws.md)
+* [Backlog do Produto](backlog/backlog-produto.md)
+* [Padronização de Deploy Automático](devops/padronizacao_deploy_automatico.md)
